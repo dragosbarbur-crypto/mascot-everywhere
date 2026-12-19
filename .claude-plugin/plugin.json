@@ -1,0 +1,1 @@
+{ "name": "mascot-everywhere", "version": "0.1.0", "license": "MIT", "description": "Pixel mascot above the prompt in every conversation, including ones already started; click it to interact.", "types": "./types/index.d.ts" }

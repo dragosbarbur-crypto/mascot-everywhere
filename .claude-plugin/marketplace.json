@@ -1,0 +1,5 @@
+{
+  "name": "mascot-everywhere",
+  "owner": { "name": "dragosbarbur-crypto" },
+  "plugins": [{ "name": "mascot-everywhere", "source": "./" }]
+}
