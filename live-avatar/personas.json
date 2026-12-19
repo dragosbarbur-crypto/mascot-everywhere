@@ -1,0 +1,8 @@
+[
+  {"name": "Robot",      "kind": "robot", "color": "#7fa6c9", "accent": "#ffd34d"},
+  {"name": "Fox",        "kind": "fox",   "color": "#e8803a", "accent": "#fff3e0"},
+  {"name": "Pixel Hero", "kind": "pixel", "color": "#3fae6a", "accent": "#f5d0a0"},
+  {"name": "Cat",        "kind": "cat",   "color": "#9a9aa8", "accent": "#f4a6b8"},
+  {"name": "Alien",      "kind": "alien", "color": "#8ed36b", "accent": "#1c1c28"},
+  {"name": "Panda",      "kind": "panda", "color": "#f4f4f4", "accent": "#202020"}
+]

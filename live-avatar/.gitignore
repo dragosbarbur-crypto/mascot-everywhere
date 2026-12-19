@@ -1,0 +1,5 @@
+face_landmarker.task
+.venv/
+__pycache__/
+*.png
+!docs/*.png

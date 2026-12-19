@@ -5,7 +5,7 @@ description: Recipes for turning the user's look into multiple fictional charact
 
 # Avatar transform recipes
 
-Scope: **fictional characters, mascots, stylized avatars, AI-generated non-existent people.** Not real-person impersonation (see the agent's hard rules).
+Ready-made script: `live-avatar/live_avatar.py` (see its README). Scope: **fictional characters, mascots, stylized avatars, AI-generated non-existent people.** Not real-person impersonation (see the agent's hard rules).
 
 ## 1. Photos
 - Generate/edit with an image tool (`generate-image`, `edit-image` skills if available): prompt = "portrait of <character>, same pose and framing as the reference" and use the user's photo only as pose/expression reference.
