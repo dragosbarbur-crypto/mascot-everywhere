@@ -19,3 +19,7 @@ In the desktop app, where `/plugin` does not run: click + next to the prompt box
 ## License
 
 MIT
+
+## Agent: avatar-transformer
+
+Ask Claude to use the `avatar-transformer` agent to turn your look into several fictional characters or avatars in photos, video files or a live camera feed (local MediaPipe + virtual camera recipe in the `avatar-transform` skill). It refuses to imitate real people without their consent and marks outputs as AI-modified.
