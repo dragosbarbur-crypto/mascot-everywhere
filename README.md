@@ -16,6 +16,10 @@ From a shell:
 
 In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `dragosbarbur-crypto/mascot-everywhere`, then Add plugin.
 
+## Also in this marketplace
+
+[`shopify-agency`](plugins/shopify-agency/README.md): Shopify store maintenance and a team of store agents, in Romanian.
+
 ## License
 
 MIT

@@ -1,5 +1,8 @@
 {
   "name": "mascot-everywhere",
   "owner": { "name": "dragosbarbur-crypto" },
-  "plugins": [{ "name": "mascot-everywhere", "source": "./" }]
+  "plugins": [
+    { "name": "mascot-everywhere", "source": "./" },
+    { "name": "shopify-agency", "source": "./plugins/shopify-agency" }
+  ]
 }
